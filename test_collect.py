@@ -1,0 +1,73 @@
+import unittest
+from datetime import date
+from collect import is_contest, norm_title, merge, scope_of, extract_deadline, same_story
+
+COLS = ["컴퓨터공학과", "경영학과"]
+
+
+def post(title, college, d="2026-12-01", url=None):
+    return {"title": title, "college": college, "date": d, "url": url or f"https://x/{college}/{title}/{d}"}
+
+
+class Filter(unittest.TestCase):
+    def test_keywords(self):
+        for t in ["2026 INHA AI 프롬프트 활용 경진대회", "아이디어 공모전 안내", "해커톤 참가자 모집", "AI x SPACE 챌린지", "i-PAC 인증 콘테스트"]:
+            self.assertTrue(is_contest(t), t)
+
+    def test_excluded(self):
+        for t in ["2026 체육대회 개최", "추계 학술대회 안내", "대회의실 사용 안내", "공모전 결과 발표", "장학금 신청 안내"]:
+            self.assertFalse(is_contest(t), t)
+
+
+class Merge(unittest.TestCase):
+    def test_norm_strips_prefix_and_dept(self):
+        a = norm_title("[안내][컴퓨터공학과] 2026 SW 경진대회 (재공지)", COLS)
+        b = norm_title("[홍보] 2026 SW  경진대회!", COLS)
+        self.assertEqual(a, b)
+
+    def test_same_notice_merged(self):
+        g = merge([post("[안내] 2026 SW 경진대회", "본부", "2026-12-02"),
+                   post("[컴퓨터공학과] 2026 SW 경진대회", "컴퓨터공학과", "2026-12-01")], COLS)
+        self.assertEqual(len(g), 1)
+        self.assertEqual(g[0]["posts"][0]["date"], "2026-12-01")  # 가장 먼저 올라온 날
+
+    def test_different_year_round_deadline_not_merged(self):
+        for a, b in [("2025 SW 경진대회", "2026 SW 경진대회"), ("제3회 해커톤", "제4회 해커톤"),
+                     ("공모전 (~12/18)", "공모전 (~12/20)")]:
+            self.assertEqual(len(merge([post(a, "본부"), post(b, "경영학과")], COLS)), 2, (a, b))
+
+    def test_far_apart_dates_not_merged(self):
+        self.assertEqual(len(merge([post("SW 경진대회", "본부", "2025-12-01"), post("SW 경진대회", "본부", "2026-12-01")], COLS)), 2)
+
+
+class Scope(unittest.TestCase):
+    def test_scope(self):
+        self.assertEqual(scope_of(["본부"]), "공통")
+        self.assertEqual(scope_of(["컴퓨터공학과", "경영학과"]), "공통")
+        self.assertEqual(scope_of(["컴퓨터공학과"]), "컴퓨터공학과")
+
+
+class Deadline(unittest.TestCase):
+    P = date(2026, 12, 1)
+
+    def test_range(self):
+        self.assertEqual(extract_deadline(["접수기간: 2026. 12. 1.(화) ~ 2026. 12. 18.(금) 18:00"], self.P), "2026-12-18")
+
+    def test_until_without_year_rolls_over(self):
+        self.assertEqual(extract_deadline(["신청 마감: 1월 5일까지"], self.P), "2027-01-05")
+
+    def test_ambiguous_is_null(self):
+        self.assertIsNone(extract_deadline(["1차 접수 ~12.10", "2차 접수 ~12.24"], self.P))
+
+    def test_unrelated_period_ignored(self):
+        self.assertIsNone(extract_deadline(["실습기간 2027. 1. 4.(월) ~ 2027. 6. 18.(금)"], self.P))
+
+
+class News(unittest.TestCase):
+    def test_same_story(self):
+        self.assertTrue(same_story("오픈AI, GPT-6 공개...추론 성능 대폭 향상", "[속보] 오픈AI, GPT-6 공개…추론 성능 향상"))
+        self.assertFalse(same_story("오픈AI, GPT-6 공개", "교육부, 2027 대입 개편안 발표"))
+
+
+if __name__ == "__main__":
+    unittest.main()

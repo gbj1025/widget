@@ -1,0 +1,500 @@
+[
+ {
+  "college": "본부",
+  "name": "공지사항",
+  "url": "https://www.inha.ac.kr/bbs/kr/8/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "전공디자인센터",
+  "name": "공지사항",
+  "url": "https://advising.inha.ac.kr/bbs/advising/3642/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "항공우주공학과",
+  "name": "공지사항",
+  "url": "https://aerospace.inha.ac.kr/bbs/aerospace/2485/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "AI융합대학",
+  "name": "공지사항",
+  "url": "https://aicc.inha.ac.kr/bbs/act/716/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "아태물류학부",
+  "name": "공지사항",
+  "url": "https://apsl.inha.ac.kr/bbs/logistics/1005/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "건축학부",
+  "name": "공지사항",
+  "url": "https://arch.inha.ac.kr/bbs/arch/539/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "예술체육대학",
+  "name": "공지사항",
+  "url": "https://artsports.inha.ac.kr/bbs/artsports/2427/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "생명공학과",
+  "name": "공지사항",
+  "url": "https://bio.inha.ac.kr/bbs/bio/605/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "생명과학과",
+  "name": "공지사항",
+  "url": "https://biology.inha.ac.kr/bbs/biology/868/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "첨단바이오의약학과",
+  "name": "공지사항",
+  "url": "https://biomedical.inha.ac.kr/bbs/biomedical/3870/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "바이오제약공학과",
+  "name": "공지사항",
+  "url": "https://biopharm.inha.ac.kr/bbs/biopharm/2549/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "경영학과",
+  "name": "공지사항",
+  "url": "https://biz.inha.ac.kr/bbs/biz/1008/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "경영대학",
+  "name": "공지사항",
+  "url": "https://cba.inha.ac.kr/bbs/cba/939/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "화학공학과",
+  "name": "공지사항",
+  "url": "https://chemeng.inha.ac.kr/bbs/chemeng/558/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "화학과",
+  "name": "공지사항",
+  "url": "https://chemistry.inha.ac.kr/bbs/chemistry/807/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "아동심리학과",
+  "name": "공지사항",
+  "url": "https://child.inha.ac.kr/bbs/child/1875/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "중국학과",
+  "name": "공지사항[학부]",
+  "url": "https://chinese.inha.ac.kr/bbs/chinese/1598/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사회인프라공학과",
+  "name": "공지사항",
+  "url": "https://civil.inha.ac.kr/bbs/civil/594/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "미디어커뮤니케이션학과",
+  "name": "공지사항",
+  "url": "https://comm.inha.ac.kr/bbs/comm/1527/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "소비자학과",
+  "name": "공지사항",
+  "url": "https://consumer.inha.ac.kr/bbs/consumer/1797/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "프런티어창의대학 융합전공",
+  "name": "공지사항",
+  "url": "https://conv.inha.ac.kr/bbs/conv/148614/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "컴퓨터공학과",
+  "name": "공지사항",
+  "url": "https://cse.inha.ac.kr/bbs/cse/242/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "문화콘텐츠문화경영학과",
+  "name": "공지사항",
+  "url": "https://culturecm.inha.ac.kr/bbs/culturecm/1976/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "경영융합학부",
+  "name": "공지사항",
+  "url": "https://cvgba.inha.ac.kr/bbs/cvgba/4000/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "인문융합학부",
+  "name": "공지사항",
+  "url": "https://cvghuman.inha.ac.kr/bbs/cvghuman/3993/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사회과학융합학부",
+  "name": "공지사항",
+  "url": "https://cvgsosci.inha.ac.kr/bbs/cvgsosci/3996/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "데이터사이언스학과",
+  "name": "공지사항",
+  "url": "https://datascience.inha.ac.kr/bbs/datascience/746/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "영어교육과",
+  "name": "공지사항",
+  "url": "https://dele.inha.ac.kr/bbs/dele/1089/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "디자인융합학과",
+  "name": "공지사항",
+  "url": "https://design.inha.ac.kr/bbs/design/148575/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "디자인테크놀로지학과",
+  "name": "공지사항",
+  "url": "https://designtech.inha.ac.kr/bbs/designtech/742/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "신소재공학과",
+  "name": "공지사항",
+  "url": "https://dmse.inha.ac.kr/bbs/dmse/535/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "인공지능공학과",
+  "name": "공지사항",
+  "url": "https://doai.inha.ac.kr/bbs/doai/731/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "경제학과",
+  "name": "공지사항",
+  "url": "https://econ.inha.ac.kr/bbs/econ/1146/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "공학융합학부",
+  "name": "공지사항",
+  "url": "https://ecs.inha.ac.kr/bbs/ecs/3978/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "교육학과",
+  "name": "공지사항",
+  "url": "https://education.inha.ac.kr/bbs/education/974/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사범대학",
+  "name": "공지사항",
+  "url": "https://educollege.inha.ac.kr/bbs/edcollege/944/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "전기전자공학부",
+  "name": "공지사항",
+  "url": "https://ee.inha.ac.kr/bbs/eee/3910/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "영미유럽인문융합학부",
+  "name": "공지사항",
+  "url": "https://ees.inha.ac.kr/bbs/ees/4010/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "에너지자원공학과",
+  "name": "공지사항",
+  "url": "https://eneres.inha.ac.kr/bbs/eneres/830/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "공과대학",
+  "name": "공지사항",
+  "url": "https://engcollege.inha.ac.kr/bbs/engineering/2462/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "환경공학과",
+  "name": "공지사항",
+  "url": "https://environment.inha.ac.kr/bbs/environment/642/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "의류디자인학과",
+  "name": "공지사항",
+  "url": "https://fashion.inha.ac.kr/bbs/fashion/1124/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "미래융합대학",
+  "name": "공지사항",
+  "url": "https://fccollege.inha.ac.kr/bbs/fccollege/2039/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "조형예술학과",
+  "name": "공지사항",
+  "url": "https://finearts.inha.ac.kr/bbs/finearts/1992/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "식품영양학과",
+  "name": "공지사항",
+  "url": "https://foodnutri.inha.ac.kr/bbs/foodnutri/847/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "바이오식품공학과",
+  "name": "공지사항",
+  "url": "https://foodscience.inha.ac.kr/bbs/foodscience/148464/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "프런티어창의대학",
+  "name": "공지사항",
+  "url": "https://generaledu.inha.ac.kr/bbs/generaledu/890/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "공간정보공학과",
+  "name": "공지사항",
+  "url": "https://geoinfo.inha.ac.kr/bbs/geoinfo/646/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "파이낸스경영학과",
+  "name": "공지사항",
+  "url": "https://gfiba.inha.ac.kr/bbs/gfiba/1100/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "문과대학",
+  "name": "공지사항",
+  "url": "https://hacollege.inha.ac.kr/bbs/hacollege/1186/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사학과",
+  "name": "공지사항",
+  "url": "https://history.inha.ac.kr/bbs/history/2055/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "이차전지융합학과",
+  "name": "공지사항",
+  "url": "https://ibattery.inha.ac.kr/bbs/ibattery/3895/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "인하공학교육혁신센터",
+  "name": "공지사항",
+  "url": "https://icee.inha.ac.kr/bbs/icee/2586/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "산업경영공학과",
+  "name": "공지사항",
+  "url": "https://ie.inha.ac.kr/bbs/ie/276/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "기후위기대응사업단",
+  "name": "공지사항",
+  "url": "https://inhahuss.inha.ac.kr/bbs/inhahuss/3597/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "고분자공학과",
+  "name": "공지사항",
+  "url": "https://inhapoly.inha.ac.kr/bbs/inhapoly/581/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "일본언어문화학과",
+  "name": "공지사항",
+  "url": "https://japan.inha.ac.kr/bbs/japan/2053/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "한국어문학과",
+  "name": "공지사항",
+  "url": "https://korean.inha.ac.kr/bbs/korean/1658/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "국어교육과",
+  "name": "공지사항",
+  "url": "https://koreanedu.inha.ac.kr/bbs/koreanedu/956/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "자유전공융합학부",
+  "name": "공지사항",
+  "url": "https://las.inha.ac.kr/bbs/las/3105/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "수학과",
+  "name": "공지사항",
+  "url": "https://math.inha.ac.kr/bbs/math/844/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "수학교육과",
+  "name": "공지사항",
+  "url": "https://mathed.inha.ac.kr/bbs/mathed/961/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "기계공학과",
+  "name": "학부공지",
+  "url": "https://mech.inha.ac.kr/bbs/mech/476/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "조선해양공학과",
+  "name": "공지사항",
+  "url": "https://naoe.inha.ac.kr/bbs/naoe/477/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "자연과학융합학부",
+  "name": "공지사항",
+  "url": "https://ncs.inha.ac.kr/bbs/ncs/3981/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "자연과학대학",
+  "name": "공지사항",
+  "url": "https://nscollege.inha.ac.kr/bbs/nscollege/811/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "간호대학",
+  "name": "대학 공지",
+  "url": "https://nursing.inha.ac.kr/bbs/nursing/2356/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "해양과학과",
+  "name": "공지사항",
+  "url": "https://ocean.inha.ac.kr/bbs/ocean/148469/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "철학과",
+  "name": "공지",
+  "url": "https://philosophy.inha.ac.kr/bbs/philosophy/1965/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "체육교육과",
+  "name": "공지사항",
+  "url": "https://physicaledu.inha.ac.kr/bbs/physicaledu/1070/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "물리학과",
+  "name": "공지사항",
+  "url": "https://physics.inha.ac.kr/bbs/physics/910/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "정치외교학과",
+  "name": "공지사항",
+  "url": "https://political.inha.ac.kr/bbs/political/1948/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "행정학과",
+  "name": "공지사항",
+  "url": "https://publicad.inha.ac.kr/bbs/publicad/1943/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "스마트모빌리티공학과",
+  "name": "공지사항",
+  "url": "https://sme.inha.ac.kr/bbs/sme/703/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사회교육과",
+  "name": "공지사항",
+  "url": "https://socialedu.inha.ac.kr/bbs/socialedu/952/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "스포츠과학과",
+  "name": "공지사항",
+  "url": "https://sport.inha.ac.kr/bbs/sport/2304/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사회과학대학",
+  "name": "공지사항",
+  "url": "https://sscollege.inha.ac.kr/bbs/sscollege/2006/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "반도체시스템공학과",
+  "name": "공지사항",
+  "url": "https://sse.inha.ac.kr/bbs/sse/3513/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "국제통상학과",
+  "name": "공지사항",
+  "url": "https://star.inha.ac.kr/bbs/star/980/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "통계학과",
+  "name": "공지사항",
+  "url": "https://statistics.inha.ac.kr/bbs/statistics/815/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "소프트웨어중심대학사업단",
+  "name": "공지사항",
+  "url": "https://swuniv.inha.ac.kr/bbs/swuniv/3113/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "연극영화학과",
+  "name": "공지사항",
+  "url": "https://theatrefilm.inha.ac.kr/bbs/theatrefilm/2430/artclList.do",
+  "type": "html"
+ },
+ {
+  "college": "사회복지학과",
+  "name": "공지사항",
+  "url": "https://welfare.inha.ac.kr/bbs/welfare/1958/artclList.do",
+  "type": "html"
+ }
+]
