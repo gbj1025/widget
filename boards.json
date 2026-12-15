@@ -6,6 +6,12 @@
   "type": "html"
  },
  {
+  "college": "교수학습개발센터",
+  "name": "센터소식(첫 페이지)",
+  "url": "https://ctlt.inha.ac.kr/",
+  "type": "home"
+ },
+ {
   "college": "전공디자인센터",
   "name": "공지사항",
   "url": "https://advising.inha.ac.kr/bbs/advising/3642/artclList.do",

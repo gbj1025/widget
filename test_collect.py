@@ -11,7 +11,8 @@ def post(title, college, d="2026-12-01", url=None):
 
 class Filter(unittest.TestCase):
     def test_keywords(self):
-        for t in ["2026 INHA AI 프롬프트 활용 경진대회", "아이디어 공모전 안내", "해커톤 참가자 모집", "AI x SPACE 챌린지", "i-PAC 인증 콘테스트"]:
+        for t in ["2026 INHA AI 프롬프트 활용 경진대회", "아이디어 공모전 안내", "해커톤 참가자 모집", "AI x SPACE 챌린지", "i-PAC 인증 콘테스트",
+                  "[2026 한국정책학회 추계학술대회] 캡스톤 디자인 정책 공모전 모집안내"]:
             self.assertTrue(is_contest(t), t)
 
     def test_excluded(self):
@@ -24,8 +25,16 @@ class Board(unittest.TestCase):
     def test_new_badge_stripped(self):
         from collect import parse_board
         row = '<tr><td><a href="/bbs/kr/8/1/artclView.do" class="artclLinkView"><!--[x]--> SW 경진대회 <span class="new">새글</span></a></td><td class="_artclTdRdate">2026.12.15.</td></tr>'
-        p = parse_board(row, {"url": "https://www.inha.ac.kr/bbs/kr/8/artclList.do", "college": "본부"})[0]
+        p = parse_board(row, {"url": "https://www.inha.ac.kr/bbs/kr/8/artclList.do", "college": "본부", "type": "html"})[0]
         self.assertEqual((p["title"], p["date"], p["url"]), ("SW 경진대회", "2026-12-15", "https://www.inha.ac.kr/bbs/kr/8/1/artclView.do"))
+
+
+    def test_home_page(self):
+        from collect import parse_board
+        page = '<li> <a href="/ko/ctl_news/news/view/10706"> <em>2026학년도 AI활용 학습 노하우 공모전 안내</em> <span><time datetime="2026-11-10T17:48:33+09:00">x</time></span> </a> </li>'
+        p = parse_board(page, {"url": "https://ctlt.inha.ac.kr/", "college": "교수학습개발센터", "type": "home"})[0]
+        self.assertEqual((p["title"], p["date"], p["url"], p["body"]),
+                         ("2026학년도 AI활용 학습 노하우 공모전 안내", "2026-11-10", "https://ctlt.inha.ac.kr/ko/ctl_news/news/view/10706", False))
 
 
 class Merge(unittest.TestCase):
