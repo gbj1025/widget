@@ -168,7 +168,7 @@ def parse_rss(xml, category, source):
             d = datetime.strptime(raw.strip()[:25], "%a, %d %b %Y %H:%M:%S").date().isoformat()
         except ValueError:
             d = (re.search(r"\d{4}-\d\d-\d\d", raw) or [None])[0]
-        ex = text(it.findtext("description"))[:300] or None
+        ex = re.sub(r"\s*The post .* appeared first on .*$", "", text(it.findtext("description")))[:300] or None  # 워드프레스 꼬리말 제거
         items.append({"id": hashlib.sha1(link.encode()).hexdigest()[:12], "category": category, "title": title,
                       "url": link, "source": source, "date": d, "excerpt": ex})
     return items
