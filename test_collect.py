@@ -15,8 +15,17 @@ class Filter(unittest.TestCase):
             self.assertTrue(is_contest(t), t)
 
     def test_excluded(self):
-        for t in ["2026 체육대회 개최", "추계 학술대회 안내", "대회의실 사용 안내", "공모전 결과 발표", "장학금 신청 안내"]:
+        for t in ["2026 체육대회 개최", "추계 학술대회 안내", "대회의실 사용 안내", "공모전 결과 발표", "장학금 신청 안내",
+                  "쇼츠 영상 공모전 결과 및 시상 안내", "iGEM 경진대회 금메달 수상", "공모전 참가비 지급 신청"]:
             self.assertFalse(is_contest(t), t)
+
+
+class Board(unittest.TestCase):
+    def test_new_badge_stripped(self):
+        from collect import parse_board
+        row = '<tr><td><a href="/bbs/kr/8/1/artclView.do" class="artclLinkView"><!--[x]--> SW 경진대회 <span class="new">새글</span></a></td><td class="_artclTdRdate">2026.12.15.</td></tr>'
+        p = parse_board(row, {"url": "https://www.inha.ac.kr/bbs/kr/8/artclList.do", "college": "본부"})[0]
+        self.assertEqual((p["title"], p["date"], p["url"]), ("SW 경진대회", "2026-12-15", "https://www.inha.ac.kr/bbs/kr/8/1/artclView.do"))
 
 
 class Merge(unittest.TestCase):

@@ -12,7 +12,7 @@ NEWS_FEEDS = [  # (category, source, url)
     ("교육", "한국대학신문", "https://news.unn.net/rss/allArticle.xml"),
 ]
 KEYWORDS = re.compile(r"공모전|대회|경진|콘테스트|해커톤|챌린지")
-NOT_CONTEST = re.compile(r"체육대회|학술대회|학술발표대회|대회의실|결과\s*발표|수상자|시상식|선정\s*결과")
+NOT_CONTEST = re.compile(r"체육대회|학술대회|학술발표대회|대회의실|결과|수상|시상|심사|참가\s*(비|비용)")
 NEWS_EXCLUDE = re.compile(r"\[(인사|부고|광고|AD|PR)\]|인사발령|부고|별세|모친상|부친상|빙모상|빙부상|주가|특징주|상한가|하한가|목표가")
 _last_hit = {}
 
@@ -50,7 +50,7 @@ def parse_board(page, board):
         a = re.search(r'href="(/bbs/[^"]+/artclView\.do)"[^>]*>(.*?)</a>', row, re.S)
         d = re.search(r'_artclTdRdate">\s*(\d{4})\.(\d{2})\.(\d{2})', row)
         if a and d:
-            title = text(re.sub(r"<!--.*?-->", "", a.group(2), flags=re.S))
+            title = re.sub(r"\s*새글$", "", text(re.sub(r"<!--.*?-->", "", a.group(2), flags=re.S)))  # '새글' 배지 제거
             posts.append({"title": title, "url": base + a.group(1), "date": "-".join(d.groups()), "college": board["college"]})
     return posts
 
