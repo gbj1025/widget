@@ -12,7 +12,9 @@ NEWS_FEEDS = [  # (category, source, url)
     ("교육", "한국대학신문", "https://news.unn.net/rss/allArticle.xml"),
 ]
 KEYWORDS = re.compile(r"공모전|대회|경진|콘테스트|해커톤|챌린지")
-NOT_CONTEST = re.compile(r"체육대회|학술대회|학술발표대회|대회의실|결과|수상|시상|심사|참가\s*(비|비용)")
+STRONG = re.compile(r"공모전|경진|콘테스트|해커톤|챌린지")
+NOT_EVENT = re.compile(r"체육대회|학술대회|학술발표대회|대회의실")  # '대회'만 있을 때만 제외
+NOT_CALL = re.compile(r"결과|수상|시상|심사|참가\s*(비|비용)")
 NEWS_EXCLUDE = re.compile(r"\[(인사|부고|광고|AD|PR)\]|인사발령|부고|별세|모친상|부친상|빙모상|빙부상|주가|특징주|상한가|하한가|목표가")
 _last_hit = {}
 
@@ -40,12 +42,18 @@ def body_lines(s):
 
 # ---------- 공지 ----------
 def is_contest(title):
-    return bool(KEYWORDS.search(title)) and not NOT_CONTEST.search(title)
+    if not KEYWORDS.search(title) or NOT_CALL.search(title):
+        return False
+    return bool(STRONG.search(title)) or not NOT_EVENT.search(title)
 
 
 def parse_board(page, board):
     base = "https://" + urlparse(board["url"]).netloc
     posts = []
+    if board["type"] == "home":  # robots.txt가 첫 페이지만 허용(교수학습개발센터): 첫 페이지의 최신 공지만, 본문은 안 읽음
+        for path, title, d in re.findall(r'<a href="(/ko/ctl_news/news/view/\d+)">\s*<em>(.*?)</em>\s*<span><time datetime="(\d{4}-\d\d-\d\d)', page, re.S):
+            posts.append({"title": text(title), "url": base + path, "date": d, "college": board["college"], "body": False})
+        return posts
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
         a = re.search(r'href="(/bbs/[^"]+/artclView\.do)"[^>]*>(.*?)</a>', row, re.S)
         d = re.search(r'_artclTdRdate">\s*(\d{4})\.(\d{2})\.(\d{2})', row)
@@ -112,7 +120,7 @@ def collect_notices(boards, state, errors):
     raw = {}
     for b in boards:
         try:
-            posts = parse_board(fetch(b["url"] + "?page=1&row=100"), b)
+            posts = parse_board(fetch(b["url"] if b["type"] == "home" else b["url"] + "?page=1&row=100"), b)
             if not posts:
                 raise ValueError("글 목록을 찾지 못함")
             raw[b["url"]] = [p for p in posts if is_contest(p["title"])]
@@ -137,6 +145,8 @@ def collect_notices(boards, state, errors):
     notices = notices[:30]
     for n in notices:  # 마감일: 본문에서, 글마다 한 번만 읽고 state에 저장
         for p in [x for x in n["_posts"] if x["url"] == n["url"]] + [x for x in n["_posts"] if x["url"] != n["url"]]:
+            if p.get("body") is False:
+                continue
             if p["url"] not in deadlines:
                 try:
                     page = fetch(p["url"])
